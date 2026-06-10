@@ -1,0 +1,20 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+env/
+.env
+.env.local
+.env.*.local
+.streamlit/secrets.toml
+
+# Large data files (store separately, e.g. Google Drive or HuggingFace)
+data/lookups/*.csv
+
+*.log
+.DS_Store
+Thumbs.db
