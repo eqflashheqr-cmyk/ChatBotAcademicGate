@@ -6,7 +6,7 @@ load_dotenv()
 LLM_BASE_URL = os.getenv("LLM_BASE_URL", "https://openrouter.ai/api/v1")
 LLM_API_KEY = os.getenv("LLM_API_KEY")
 LLM_MODEL = os.getenv("LLM_MODEL", "qwen/qwen3.6-flash")
-LLM_SITE_URL = os.getenv("LLM_SITE_URL", "https://github.com/your-repo")
+LLM_SITE_URL = os.getenv("LLM_SITE_URL", "https://github.com/eqflashheqr-cmyk/ChatBotAcademicGate")
 LLM_SITE_NAME = os.getenv("LLM_SITE_NAME", "AcademicGate Chatbot")
 
 QDRANT_URL = os.getenv("QDRANT_URL")
